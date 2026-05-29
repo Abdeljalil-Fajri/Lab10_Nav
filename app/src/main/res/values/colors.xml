@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1B5E</color>
+    <color name="accent">#FFC107</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_grey">#F5F5F5</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_grey">#757575</color>
+    <color name="grade_high">#4CAF50</color>
+    <color name="grade_mid">#FF9800</color>
+    <color name="grade_low">#F44336</color>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudentHub</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_grades">Grades</string>
+    <string name="nav_courses">Courses</string>
+    <string name="student_name">Abdeljalil Fajri</string>
+    <string name="student_id">ID: STU-2024-0042</string>
+    <string name="student_major">Major: Computer Science</string>
+    <string name="welcome_message">Welcome back, Abdeljalil! You have 3 assignments due this week.</string>
+</resources>
